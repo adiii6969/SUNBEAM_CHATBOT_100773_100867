@@ -1,0 +1,4 @@
+Agentic AI Project 
+-RAG Pipeline
+-Single Agenti
+-Multi Agentic

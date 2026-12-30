@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# IIT-100773-ADITYA
+Your local README
 =======
-# SUNBEAM_CHATBOT_100773_100867
->>>>>>> 17d6fd7252bd37a3f2ca3b142477c5824466dec5
+GitHub README
+>>>>>>> origin/main

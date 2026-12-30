@@ -1,0 +1,41 @@
+{
+      "_id": "69dd18fc63f6f78345d0f1c1",
+      "name": "Python(Offer till 23 Jan 2027)",
+      "slug": "pythonoffer-till-23-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 50-hour Python Development course covering fundamentals to backend development and ML foundations, suitable for anyone with any programming background.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;Python&nbsp;Development&nbsp;course&nbsp;that&nbsp;covers&nbsp;Python&nbsp;from&nbsp;basics&nbsp;to&nbsp;advanced&nbsp;topics&nbsp;including&nbsp;OOP,&nbsp;data&nbsp;handling&nbsp;for&nbsp;ML&nbsp;(NumPy,&nbsp;Pandas),&nbsp;and&nbsp;backend&nbsp;development&nbsp;with&nbsp;Flask/FastAPI.&nbsp;The&nbsp;course&nbsp;establishes&nbsp;groundwork&nbsp;for&nbsp;Machine&nbsp;Learning&nbsp;and&nbsp;Data&nbsp;Science&nbsp;pursuits.&nbsp;Live&nbsp;hands-on&nbsp;instruction&nbsp;with&nbsp;module-end&nbsp;quizzes&nbsp;and&nbsp;Q&amp;A&nbsp;sessions&nbsp;integrated.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EWho&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?\u003C/span\u003E\u003C/h3\u003E\u003Cul\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EAspiring&nbsp;Software&nbsp;Engineers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EBackend&nbsp;Developers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EWorking&nbsp;Professionals&nbsp;Upgrading&nbsp;Their&nbsp;Skillset\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EFuture&nbsp;Data&nbsp;Scientists,&nbsp;ML&nbsp;and&nbsp;Data&nbsp;Engineers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EFuture&nbsp;IOT&nbsp;Developers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EFull-Stack&nbsp;Aspirants\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003EStudents&nbsp;and&nbsp;Fresh&nbsp;Graduates\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"color: rgb(34, 34, 34); background-color: rgb(255, 255, 255);\"\u003ETechnical&nbsp;Interview&nbsp;Candidates\u003C/span\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;9100\u003C/s\u003E&nbsp;&nbsp;₹7979/-&nbsp;(Valid&nbsp;till&nbsp;23&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h3\u003E\u003Ch3\u003E\u003C/h3\u003E",
+      "duration": {
+        "value": 50,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Any programming language background"
+      ],
+      "learningOutcomes": [
+        "Core & Advanced Python programming",
+        "Python Modular Programming Approach",
+        "Exception Handling and Debugging",
+        "File Handling",
+        "Python standard Libraries",
+        "Object-Oriented Programming",
+        "Data handling in Machine Learning",
+        "Backend development foundation",
+        "Python database connectivity"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1841,
+      "createdAt": "2026-04-13T16:25:32.300Z",
+      "updatedAt": "2026-12-27T18:54:47.212Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276275009-a6f69d05.jpg",
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ],
+      "order": 0
+    }

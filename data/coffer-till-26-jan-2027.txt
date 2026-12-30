@@ -1,0 +1,42 @@
+ {
+      "_id": "69dd18fc63f6f78345d0f1c5",
+      "name": "C++(Offer till 26 Jan 2027)",
+      "slug": "coffer-till-26-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 60-hour course on classic C++ teaching OOP concepts, STL, Advanced features and C++ Internals.\nCheck out the offers below.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;C++&nbsp;training&nbsp;program&nbsp;targeting&nbsp;students,&nbsp;fresher&nbsp;graduates,&nbsp;and&nbsp;working&nbsp;professionals&nbsp;seeking&nbsp;to&nbsp;advance&nbsp;their&nbsp;programming&nbsp;capabilities.&nbsp;The&nbsp;course&nbsp;builds&nbsp;on&nbsp;C&nbsp;programming&nbsp;knowledge&nbsp;to&nbsp;cover&nbsp;all&nbsp;major&nbsp;C++&nbsp;features&nbsp;including&nbsp;object-oriented&nbsp;programming,&nbsp;templates,&nbsp;STL,&nbsp;exception&nbsp;handling,&nbsp;operator&nbsp;overloading,&nbsp;and&nbsp;file&nbsp;I/O.\u003C/p\u003E\u003Ch2\u003E\u003C/h2\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"color: oklch(0.21 0.034 264.665); background-color: rgb(255, 255, 255);\"\u003EWho&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?\u003C/strong\u003E\u003C/h2\u003E\u003Cul\u003E\u003Cli\u003EAspiring&nbsp;Game&nbsp;Developers\u003C/li\u003E\u003Cli\u003EModern&nbsp;Embedded&nbsp;Systems&nbsp;Developers\u003C/li\u003E\u003Cli\u003ESystems&nbsp;&amp;&nbsp;Application&nbsp;Programmers\u003C/li\u003E\u003Cli\u003EDevelopers&nbsp;Building&nbsp;High-Performance&nbsp;Applications\u003C/li\u003E\u003Cli\u003EC&nbsp;Developers&nbsp;Moving&nbsp;to&nbsp;C++\u003C/li\u003E\u003Cli\u003EStudents&nbsp;and&nbsp;Fresh&nbsp;Graduates\u003C/li\u003E\u003Cli\u003ETechnical&nbsp;Interview&nbsp;Candidates\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;8484\u003C/s\u003E&nbsp;₹7575/-&nbsp;(Valid&nbsp;till&nbsp;26&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h2\u003E",
+      "duration": {
+        "value": 60,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "C Programming knowledge required"
+      ],
+      "learningOutcomes": [
+        "Core & Advanced C++ programming",
+        "Object-Oriented Design & Programming (OOD & OOP)",
+        "C++ Under the Hood",
+        "Memory Management",
+        "Exception Handling",
+        "STL Containers & Algorithms",
+        "File Handling",
+        "Operator Overloading",
+        "Standard C++ Practices"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1643,
+      "createdAt": "2026-04-13T16:25:32.326Z",
+      "updatedAt": "2026-12-28T04:28:40.857Z",
+      "order": 0,
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ],
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276334214-b35f8878.jpg",
+      "youtubeUrl": "https://youtu.be/2r4RWjefMVg"
+    }

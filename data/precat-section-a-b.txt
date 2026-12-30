@@ -1,0 +1,46 @@
+{
+      "_id": "69e1ffba867bcec800c69aee",
+      "name": "PreCAT-(Section A + B)",
+      "slug": "precat-section-a-b",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d68",
+        "name": "Entrance Preparatory Courses",
+        "slug": "entrance-preparatory-courses",
+        "icon": "fa-graduation-cap"
+      },
+      "shortDescription": "A comprehensive preparatory program designed for students eligible for postgraduate certificate program offered by CDAC , covering foundational and advanced computer science concepts.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;preparatory&nbsp;program&nbsp;designed&nbsp;for&nbsp;students&nbsp;eligible&nbsp;for&nbsp;full-time&nbsp;postgraduate&nbsp;courses.&nbsp;Covers&nbsp;general&nbsp;aptitude&nbsp;(quantitative,&nbsp;reasoning,&nbsp;English),&nbsp;computer&nbsp;fundamentals,&nbsp;C&nbsp;programming,&nbsp;data&nbsp;structures,&nbsp;C++&nbsp;object-oriented&nbsp;concepts,&nbsp;operating&nbsp;systems,&nbsp;networking,&nbsp;big&nbsp;data&nbsp;basics,&nbsp;AI&nbsp;introduction,&nbsp;computer&nbsp;architecture,&nbsp;digital&nbsp;electronics,&nbsp;and&nbsp;microprocessor&nbsp;fundamentals.&nbsp;Prepares&nbsp;students&nbsp;for&nbsp;C-DAC&nbsp;and&nbsp;similar&nbsp;entrance&nbsp;examinations.\u003C/p\u003E",
+      "duration": {
+        "value": 200,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Computer Fundamentals ... Students who are eligible for Full-time PGCP Courses offered by CDAC(e.g., B.E., B.Tech, MCA, M.Sc. Computer Science graduates)"
+      ],
+      "learningOutcomes": [
+        "All C-CAT entrance exam topics",
+        "frequently asked topics",
+        "Learn shortcut techniques & smart tricks for Quantitative Aptitude",
+        "tricks to improve speed + accuracy to solve more questions in less time",
+        "reasoning, puzzles, and analytical thinking",
+        "a structured approach to crack complex problems easily",
+        "C-CAT level questions & mock tests",
+        "actual exam pattern and difficulty level",
+        "vocabulary, grammar & comprehension skills",
+        "fundamentals in C Programming & Data Structures",
+        "Understand Operating Systems, Networking & OOP concepts",
+        "being an fresher how to prepare for both exam + industry technical interviews",
+        "Introduction to Big Data & Artificial Intelligence concepts",
+        "latest technology trends"
+      ],
+      "youtubeUrl": "https://www.youtube.com/watch?v=O8kTYRNWnrc",
+      "featured": true,
+      "isActive": true,
+      "viewCount": 6421,
+      "createdAt": "2026-04-17T09:39:06.255Z",
+      "updatedAt": "2026-12-28T04:51:35.746Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1782205072394-38e192ab.jpg",
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ]
+    }

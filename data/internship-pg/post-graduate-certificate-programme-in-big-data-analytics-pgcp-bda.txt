@@ -1,0 +1,30 @@
+{
+      "_id": "69f1a0feff50429bb23416e0",
+      "name": "Post Graduate Certificate Programme in Big Data Analytics (PGCP-BDA)",
+      "slug": "post-graduate-certificate-programme-in-big-data-analytics-pgcp-bda",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E&nbsp;This&nbsp;course&nbsp;is&nbsp;suitable&nbsp;for&nbsp;those&nbsp;already&nbsp;working&nbsp;in&nbsp;analytics&nbsp;to&nbsp;enhance&nbsp;their&nbsp;theoretical&nbsp;and&nbsp;conceptual&nbsp;knowledge,&nbsp;as&nbsp;well&nbsp;as&nbsp;those&nbsp;with&nbsp;analytical&nbsp;aptitude&nbsp;who&nbsp;want&nbsp;to&nbsp;start&nbsp;a&nbsp;career&nbsp;in&nbsp;big&nbsp;data&nbsp;analytics&nbsp;across&nbsp;various&nbsp;business&nbsp;sectors.&nbsp;Students&nbsp;will&nbsp;be&nbsp;able&nbsp;to&nbsp;work&nbsp;with&nbsp;big&nbsp;data&nbsp;platforms,&nbsp;analyze&nbsp;various&nbsp;big&nbsp;data&nbsp;analysis&nbsp;techniques&nbsp;for&nbsp;useful&nbsp;business&nbsp;applications,&nbsp;design&nbsp;efficient&nbsp;algorithms&nbsp;for&nbsp;mining&nbsp;data&nbsp;from&nbsp;large&nbsp;volumes,&nbsp;analyze&nbsp;Hadoop&nbsp;and&nbsp;Map&nbsp;Reduce&nbsp;techniques&nbsp;associated&nbsp;with&nbsp;big&nbsp;data&nbsp;analytics,&nbsp;and&nbsp;explore&nbsp;big&nbsp;data&nbsp;applications\u003C/p\u003E\u003Cp\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EThe&nbsp;Postgraduate&nbsp;Certificate&nbsp;Programme&nbsp;in&nbsp;Big&nbsp;Data&nbsp;Analytics&nbsp;(PGCP-BDA)&nbsp;blends&nbsp;theory&nbsp;and&nbsp;practical&nbsp;focus&nbsp;on&nbsp;the&nbsp;following:\u003C/span\u003E\u003C/p\u003E\u003Cul\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EExplore&nbsp;the&nbsp;fundamental&nbsp;concepts&nbsp;of&nbsp;Big&nbsp;Data&nbsp;Analytics&nbsp;with&nbsp;in-depth&nbsp;knowledge&nbsp;and&nbsp;understanding&nbsp;of&nbsp;the&nbsp;Big&nbsp;Data&nbsp;Analytics&nbsp;domain\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EUnderstanding&nbsp;different&nbsp;search&nbsp;methods&nbsp;and&nbsp;visualization&nbsp;techniques&nbsp;and&nbsp;using&nbsp;different&nbsp;techniques&nbsp;for&nbsp;data&nbsp;stream&nbsp;mining\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003ETo&nbsp;analyze&nbsp;and&nbsp;solve&nbsp;conceptual&nbsp;and&nbsp;practical&nbsp;problems&nbsp;from&nbsp;diverse&nbsp;industries&nbsp;such&nbsp;as&nbsp;government&nbsp;manufacturing,&nbsp;retail,&nbsp;education,&nbsp;banking/finance,&nbsp;healthcare,&nbsp;and&nbsp;pharmaceutical\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EUndertake&nbsp;consultancy&nbsp;and&nbsp;industrial&nbsp;projects&nbsp;with&nbsp;significant&nbsp;data&nbsp;analytics&nbsp;component&nbsp;to&nbsp;better&nbsp;understand&nbsp;theoretical&nbsp;concepts&nbsp;from&nbsp;statistics,&nbsp;economics&nbsp;and&nbsp;building&nbsp;future&nbsp;solutions&nbsp;data&nbsp;analytics&nbsp;to&nbsp;impact&nbsp;technological&nbsp;advancements\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003ETo&nbsp;be&nbsp;prepared&nbsp;to&nbsp;use&nbsp;advanced&nbsp;analytical&nbsp;tools/decision&nbsp;making&nbsp;tools/operational&nbsp;research&nbsp;techniques&nbsp;to&nbsp;analyse&nbsp;complex&nbsp;problems&nbsp;and&nbsp;develop&nbsp;new&nbsp;such&nbsp;techniques&nbsp;for&nbsp;the&nbsp;future.\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003ETo&nbsp;understand&nbsp;cloud&nbsp;computing,&nbsp;it&nbsp;is&nbsp;important&nbsp;to&nbsp;understand&nbsp;the&nbsp;dynamically&nbsp;changing&nbsp;resources&nbsp;and&nbsp;services&nbsp;that&nbsp;are&nbsp;being&nbsp;accessed&nbsp;and&nbsp;the&nbsp;need&nbsp;for&nbsp;the&nbsp;functioning&nbsp;to&nbsp;be&nbsp;organized.\u003C/span\u003E\u003C/li\u003E\u003C/ul\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": [],
+      "learningOutcomes": [
+        "After completing this course, students will be trained in Statistics and Machine Learning using Python. They will make data driven decisions which provide them a competitive advantage in the market, technologies like Hadoop, Spark, Hive, Machine Learning provides a spring board for AI which makes them ready for Industry 4.0. At the end of the course, students will be able to work as data analysts, data engineers. Studying Big Data will broaden their horizon by surpassing market forecast / predictions for Big Data Analytics."
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 3643,
+      "createdAt": "2026-04-29T06:11:10.157Z",
+      "updatedAt": "2026-12-28T04:10:22.808Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809941908-afc38019.jpg",
+      "shortDescription": "The PGCP-BDA will educate candidates who want to make an impact in the corporate and academic world in the field of Big Data Analytics as Data Scientists and Researchers, Big Data Leads/Investigators/Managers, Business Analysts and Data Visualization Specialists.",
+      "visibleOn": [
+        "sunbeaminfo.com"
+      ]
+    }

@@ -1,0 +1,43 @@
+{
+      "_id": "69dd18fc63f6f78345d0f1f1",
+      "name": "Generative AI Internship",
+      "slug": "generative-ai-internship",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d73",
+        "name": "Internship Programs",
+        "slug": "internship-programs",
+        "icon": "fa-laptop-code"
+      },
+      "shortDescription": "Hands-on internship creating intelligent LLM applications using Python, LangChain, Ollama, and Streamlit at Sunbeam Hinjawadi campus.",
+      "description": "\u003Cp\u003EA&nbsp;project-based&nbsp;internship&nbsp;program&nbsp;focused&nbsp;on&nbsp;building&nbsp;intelligent&nbsp;applications&nbsp;with&nbsp;Large&nbsp;Language&nbsp;Models.&nbsp;Students&nbsp;work&nbsp;on&nbsp;real&nbsp;mini&nbsp;projects&nbsp;using&nbsp;advanced&nbsp;Python,&nbsp;LLM&nbsp;models,&nbsp;Ollama,&nbsp;LangChain,&nbsp;and&nbsp;Streamlit.&nbsp;Available&nbsp;in&nbsp;1-month,&nbsp;2-month,&nbsp;and&nbsp;6-month&nbsp;durations.&nbsp;Features&nbsp;Zoom-based&nbsp;evaluations&nbsp;and&nbsp;a&nbsp;Project&nbsp;Evaluation&nbsp;Report&nbsp;shared&nbsp;with&nbsp;colleges.\u003C/p\u003E",
+      "duration": {
+        "value": 1,
+        "unit": "months"
+      },
+      "prerequisites": [
+        "Python and Database knowledge"
+      ],
+      "learningOutcomes": [
+        "Hands-on LLM application development",
+        "Multiple duration options",
+        "Project Evaluation Report for colleges",
+        "Expert mentorship",
+        "Completion certificate",
+        "Location: Hinjawadi, Pune",
+        "Generative AI Developer",
+        "LLM Application Developer",
+        "AI Engineer"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 699,
+      "createdAt": "2026-04-13T16:25:32.463Z",
+      "updatedAt": "2026-12-27T16:49:24.773Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1780384617761-7162c96f.jpg",
+      "youtubeUrl": "https://youtube.com/shorts/ISt_jPr9bO4?si=f96QrSkaS5bBZEst",
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ],
+      "order": 0
+    }
+  

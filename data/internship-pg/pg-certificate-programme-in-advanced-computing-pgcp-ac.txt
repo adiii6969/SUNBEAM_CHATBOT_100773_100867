@@ -1,0 +1,42 @@
+{
+  "success": true,
+  "message": "Courses retrieved successfully",
+  "data": [
+    {
+      "_id": "69f081f6ff50429bb2340208",
+      "name": "PG Certificate Programme in Advanced Computing (PGCP-AC)",
+      "slug": "pg-certificate-programme-in-advanced-computing-pgcp-ac",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(33, 37, 41); background-color: rgb(255, 255, 255);\"\u003EThis&nbsp;course&nbsp;is&nbsp;targeted&nbsp;towards&nbsp;engineering&nbsp;graduates&nbsp;and&nbsp;MCA/MSc&nbsp;who&nbsp;wish&nbsp;to&nbsp;enter&nbsp;the&nbsp;field&nbsp;of&nbsp;advanced&nbsp;computing.&nbsp;The&nbsp;aim&nbsp;of&nbsp;this&nbsp;course&nbsp;is&nbsp;to&nbsp;prepare&nbsp;students&nbsp;to&nbsp;be&nbsp;able&nbsp;to&nbsp;work&nbsp;in&nbsp;the&nbsp;current&nbsp;technological&nbsp;landscape,&nbsp;keep&nbsp;pace&nbsp;with&nbsp;the&nbsp;changes&nbsp;taking&nbsp;place&nbsp;in&nbsp;technology&nbsp;and&nbsp;meet&nbsp;the&nbsp;needs&nbsp;of&nbsp;the&nbsp;ever-growing&nbsp;information&nbsp;technology&nbsp;industry.&nbsp;The&nbsp;entire&nbsp;curriculum,&nbsp;syllabus,&nbsp;teaching&nbsp;methodology&nbsp;and&nbsp;course&nbsp;style&nbsp;are&nbsp;based&nbsp;on&nbsp;the&nbsp;rich&nbsp;research&nbsp;and&nbsp;development&nbsp;background&nbsp;of&nbsp;C-DAC.&nbsp;The&nbsp;PGCP-AC&nbsp;course,&nbsp;running&nbsp;successfully&nbsp;for&nbsp;over&nbsp;25&nbsp;years,&nbsp;has&nbsp;produced&nbsp;thousands&nbsp;of&nbsp;professionals&nbsp;who&nbsp;are&nbsp;well&nbsp;placed&nbsp;in&nbsp;the&nbsp;industry&nbsp;today.\u003C/span\u003E\u003C/p\u003E",
+      "prerequisites": [
+        "CDAC Common Admission Test"
+      ],
+      "learningOutcomes": [
+        "After completing the course students will be able to acquire the following skills:",
+        "Using technologies to effectively access and interpret information",
+        "Apply their analytical skills to investigate unfamiliar problems using web technologies like HTML 5.0, CSS, Java Script, Jquery, React JS",
+        "Using quantitative data confidently and competently",
+        "Using communication technologies effectively",
+        "Understanding the multi-tier architecture of the web-based enterprise applications used. Enterprise JavaBeans. Integrating Servlets, JSPs with EJBs and databases in a J2EE application",
+        "NET architecture, developing and maintaining applications"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 6376,
+      "createdAt": "2026-04-28T09:46:30.592Z",
+      "updatedAt": "2026-12-28T04:08:14.955Z",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777810016339-8978b8ce.jpg",
+      "shortDescription": "The most popular PG certificate programme of C-DAC is PGCP-AC. ",
+      "visibleOn": [
+        "sunbeaminfo.com"
+      ]
+    }

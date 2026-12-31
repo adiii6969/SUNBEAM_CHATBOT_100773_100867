@@ -1,0 +1,35 @@
+{
+      "_id": "69f08f4cff50429bb234053e",
+      "name": "Post Graduate Certificate Programme in Mobile Computing (PGCP-MC)",
+      "slug": "post-graduate-certificate-programme-in-mobile-computing-pgcp-mc",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(33, 37, 41);\"\u003EThe&nbsp;Post-Graduate&nbsp;Certificate&nbsp;Programme&nbsp;in&nbsp;Mobile&nbsp;Computing&nbsp;(PGCP-MC)&nbsp;is&nbsp;targeted&nbsp;towards&nbsp;electronics/computer&nbsp;sciences/IT&nbsp;engineers&nbsp;who&nbsp;wish&nbsp;to&nbsp;venture&nbsp;into&nbsp;the&nbsp;domain&nbsp;of&nbsp;mobile&nbsp;computing.&nbsp;The&nbsp;course&nbsp;aims&nbsp;to&nbsp;groom&nbsp;the&nbsp;students&nbsp;to&nbsp;enable&nbsp;them&nbsp;to&nbsp;work&nbsp;on&nbsp;current&nbsp;technology&nbsp;scenarios&nbsp;as&nbsp;well&nbsp;as&nbsp;prepare&nbsp;them&nbsp;to&nbsp;keep&nbsp;pace&nbsp;with&nbsp;the&nbsp;changing&nbsp;face&nbsp;of&nbsp;technology&nbsp;and&nbsp;requirements&nbsp;of&nbsp;an&nbsp;exponentially&nbsp;growing&nbsp;mobile&nbsp;industry.&nbsp;The&nbsp;entire&nbsp;course&nbsp;syllabus,&nbsp;courseware,&nbsp;teaching&nbsp;methodology&nbsp;and&nbsp;the&nbsp;course&nbsp;delivery&nbsp;have&nbsp;been&nbsp;derived&nbsp;from&nbsp;the&nbsp;rich&nbsp;research&nbsp;and&nbsp;development&nbsp;background&nbsp;of&nbsp;C-DAC.\u003C/span\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "CDAC Common Admmission Test"
+      ],
+      "learningOutcomes": [
+        "After completing the course students will be able to acquire the following skills: Design and build advanced native apps on Android and iOS platforms Work with cross-functional teams to define, design, and ship new features Unit-test code for robustness, including edge cases, usability, and general reliability. Identify and correct bottlenecks and fix bugs to maximize development efficiency, continuously discover, evaluate, and implement new technologies.",
+        "Designing and building hybrid mobile apps using React Native, HTML5, CSS and JavaScript web standards.",
+        "Analyze and explain the behavior of programs associated with the fundamental program, create, design, and implement a class based on the characteristics and behaviors of objects. Design and implement components such as: Session, Entity, EJB. Understanding the multi-tier architecture of web-based enterprise applications using Enterprise JavaBeans. Integrating Servlets, JSP with EJB and Database in J2EE application. Understanding Deployment Descriptors and Enterprise Application Deployment.",
+        "How to think creatively, analytically, and abstractly about computational problems."
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 2820,
+      "createdAt": "2026-04-28T10:43:24.069Z",
+      "updatedAt": "2026-12-28T04:03:30.997Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809992895-f730999b.jpg",
+      "shortDescription": "The Postgraduate Certificate Programme in Mobile Computing (PGCP-MC) targets electronics, computer science or IT engineers who wish to enter the field of mobile computing. ",
+      "visibleOn": [
+        "sunbeaminfo.com"
+      ]
+    }

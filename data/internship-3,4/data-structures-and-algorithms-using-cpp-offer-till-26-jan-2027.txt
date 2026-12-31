@@ -1,0 +1,42 @@
+{
+      "_id": "69dd18fc63f6f78345d0f1ca",
+      "name": "Data Structures and Algorithms Using CPP (Offer till 26 Jan 2027)",
+      "slug": "data-structures-and-algorithms-using-cpp-offer-till-26-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 60-hour DSA course using Java with live coding, covering linked lists, trees, graphs, sorting algorithms, and interview preparation.",
+      "description": "\u003Cp\u003EA&nbsp;comprehensive&nbsp;Data&nbsp;Structures&nbsp;and&nbsp;Algorithms&nbsp;course&nbsp;using&nbsp;CPP&nbsp;that&nbsp;prepares&nbsp;students&nbsp;and&nbsp;professionals&nbsp;for&nbsp;technical&nbsp;interviews&nbsp;and&nbsp;competitive&nbsp;programming.&nbsp;Features&nbsp;live&nbsp;coding&nbsp;sessions&nbsp;with&nbsp;instructors&nbsp;and&nbsp;line-by-line&nbsp;CPP&nbsp;implementations,&nbsp;supplemented&nbsp;by&nbsp;Java&nbsp;and&nbsp;Python&nbsp;code&nbsp;samples.&nbsp;Covers&nbsp;foundational&nbsp;to&nbsp;advanced&nbsp;data&nbsp;structures&nbsp;and&nbsp;algorithms&nbsp;with&nbsp;complexity&nbsp;analysis&nbsp;throughout.\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003C/h2\u003E\u003Ch2\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255);\"\u003EWho&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?\u003C/span\u003E\u003C/h2\u003E\u003Cul\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003EEngineering&nbsp;Students&nbsp;Preparing&nbsp;for&nbsp;Placements\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Fresh&nbsp;Graduates&nbsp;Seeking&nbsp;Software&nbsp;Development&nbsp;Roles\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Competitive&nbsp;Programming&nbsp;Enthusiasts\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Developers&nbsp;Looking&nbsp;to&nbsp;Strengthen&nbsp;Problem-Solving&nbsp;Skills\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Candidates&nbsp;Preparing&nbsp;for&nbsp;Technical&nbsp;Interviews\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Aspiring&nbsp;Software&nbsp;Engineers&nbsp;and&nbsp;Backend&nbsp;Developers\u003C/span\u003E\u003C/li\u003E\u003Cli\u003E\u003Cspan style=\"background-color: rgb(255, 255, 255); color: rgb(0, 0, 0);\"\u003E&nbsp;Professionals&nbsp;Revisiting&nbsp;Core&nbsp;Computer&nbsp;Science&nbsp;Concepts\u003C/span\u003E\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;7979\u003C/s\u003E&nbsp;₹6996&nbsp;(Valid&nbsp;till&nbsp;26&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h2\u003E",
+      "duration": {
+        "value": 60,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Java programming knowledge including classes, objects, generics, and Java collections (ArrayList)"
+      ],
+      "learningOutcomes": [
+        "Time and Space Complexity Analysis",
+        "Algorithm Design Techniques",
+        "Searching And Sorting Algorithms",
+        "Recursion",
+        "Hashing Techniques",
+        "Stack, Queue and Linked List",
+        "Tree, Graph and Heap",
+        "Problem Solving Techniques",
+        "Competitive and Interview Questions"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1278,
+      "createdAt": "2026-04-13T16:25:32.333Z",
+      "updatedAt": "2026-12-28T04:30:07.195Z",
+      "order": 0,
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ],
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276318062-5e7918e9.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=mrgUGGoZ3U4"
+    }

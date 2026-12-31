@@ -1,0 +1,43 @@
+{
+      "_id": "69dd18fc63f6f78345d0f1bc",
+      "name": "CoreJava(Offer till 23 Jan 2027)",
+      "slug": "corejavaoffer-till-23-jan-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "The Core Java program is designed for students, fresher graduates and working professionals who are seeking to strengthen their Java programming expertise.\nThe course covers Java fundamentals from basics to advanced topics including object-oriented programming, exception handling, functional programming, generics, collections framework, multithreading, file I/O, and reflection. ",
+      "description": "\u003Cp\u003EAn&nbsp;in-depth&nbsp;Core&nbsp;Java&nbsp;training&nbsp;program&nbsp;welcoming&nbsp;students,&nbsp;fresher&nbsp;graduates,&nbsp;and&nbsp;working&nbsp;professionals&nbsp;seeking&nbsp;to&nbsp;strengthen&nbsp;their&nbsp;Java&nbsp;programming&nbsp;expertise.&nbsp;The&nbsp;course&nbsp;covers&nbsp;Java&nbsp;fundamentals&nbsp;through&nbsp;advanced&nbsp;topics&nbsp;including&nbsp;object-oriented&nbsp;programming,&nbsp;exception&nbsp;handling,&nbsp;functional&nbsp;programming,&nbsp;generics,&nbsp;collections&nbsp;framework,&nbsp;multithreading,&nbsp;file&nbsp;I/O,&nbsp;and&nbsp;reflection.&nbsp;Recorded&nbsp;videos&nbsp;accessible&nbsp;for&nbsp;continued&nbsp;learning.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E\u003C/h3\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong\u003E&nbsp;Who&nbsp;should&nbsp;join&nbsp;this&nbsp;Course?&nbsp;&nbsp;\u003C/strong\u003E\u003C/h2\u003E\u003Cul\u003E\u003Cli\u003EBeginners&nbsp;and&nbsp;students\u003C/li\u003E\u003Cli\u003EFresh&nbsp;Graduates&nbsp;\u003C/li\u003E\u003Cli\u003ETechnical&nbsp;Interview&nbsp;Candidates\u003C/li\u003E\u003Cli\u003EAspiring&nbsp;Backend&nbsp;Developers\u003C/li\u003E\u003Cli\u003EQA&nbsp;&amp;&nbsp;Automation&nbsp;Testers\u003C/li\u003E\u003Cli\u003EAndroid&nbsp;App&nbsp;Developers&nbsp;&nbsp;&nbsp;\u003C/li\u003E\u003Cli\u003EWorking&nbsp;professionals&nbsp;who&nbsp;wants&nbsp;to&nbsp;learn&nbsp;Java\u003C/li\u003E\u003C/ul\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch3\u003E&nbsp;\u003C/h3\u003E\u003Ch3\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;8900\u003C/s\u003E&nbsp;₹7777/-&nbsp;(Valid&nbsp;till&nbsp;23&nbsp;Jan&nbsp;2027)\u003C/strong\u003E\u003C/h3\u003E",
+      "duration": {
+        "value": 80,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Foundational understanding of object-oriented programming principles including classes, objects, overloading, constructors, inheritance, and virtual functions"
+      ],
+      "learningOutcomes": [
+        "Object Oriented Concepts using Java",
+        "Exception Handling",
+        "Generics",
+        "Collection Framework",
+        "Java 8 Features",
+        "Functional Programming",
+        "Stream API 8. File IO",
+        "Multithreading",
+        "Reflection and Annotation",
+        "Basis of Java required for Android, Spring, and Enterprise Java"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 1413,
+      "createdAt": "2026-04-13T16:25:32.290Z",
+      "updatedAt": "2026-12-27T16:40:09.830Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276225651-c7008947.jpg",
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ],
+      "order": 0,
+      "youtubeUrl": "https://youtu.be/SEW_uUm4jn8?si=W3ZSESWyicLGJ9C7"
+    }

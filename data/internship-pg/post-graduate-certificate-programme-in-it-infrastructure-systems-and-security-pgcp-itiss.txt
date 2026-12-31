@@ -1,0 +1,32 @@
+  {
+      "_id": "69f1a718ff50429bb234179f",
+      "name": "Post Graduate Certificate Programme in IT Infrastructure, Systems and Security (PGCP-ITISS)",
+      "slug": "post-graduate-certificate-programme-in-it-infrastructure-systems-and-security-pgcp-itiss",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(33, 37, 41); background-color: rgb(255, 255, 255);\"\u003EThe&nbsp;objective&nbsp;of&nbsp;this&nbsp;course&nbsp;is&nbsp;to&nbsp;enable&nbsp;students&nbsp;to&nbsp;understand&nbsp;the&nbsp;concepts&nbsp;of&nbsp;network&nbsp;security&nbsp;and&nbsp;learn&nbsp;techniques&nbsp;to&nbsp;detect&nbsp;attacks&nbsp;and&nbsp;secure&nbsp;the&nbsp;network&nbsp;from&nbsp;internal&nbsp;and&nbsp;external&nbsp;attacks.&nbsp;At&nbsp;the&nbsp;end&nbsp;of&nbsp;the&nbsp;course,&nbsp;students&nbsp;will&nbsp;be&nbsp;able&nbsp;to&nbsp;recognize&nbsp;various&nbsp;common&nbsp;security&nbsp;threats&nbsp;and&nbsp;vulnerabilities,&nbsp;understand&nbsp;the&nbsp;principles&nbsp;and&nbsp;practices&nbsp;of&nbsp;cryptographic&nbsp;techniques,&nbsp;identify&nbsp;and&nbsp;analyze&nbsp;security&nbsp;problems&nbsp;specific&nbsp;to&nbsp;a&nbsp;given&nbsp;application,&nbsp;and&nbsp;apply&nbsp;appropriate&nbsp;security&nbsp;techniques&nbsp;to&nbsp;address&nbsp;security&nbsp;issues.\u003C/span\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "CDAC Common Admission Test"
+      ],
+      "learningOutcomes": [
+        "The theoretical and practical mix of the Post Graduate Certificate Programme in IT Infrastructure, Systems and Security (PGCP-ITISS) programme has the following focus:  Understanding the concepts of data center management, application security implementation and using various techniques for ethical hacking and cyber forensics Analyzing threat detection techniques, intrusion detection and prevention measures Use advanced tools/decision making instruments/techniques to analyse complex problems and be prepared to develop such new techniques for the future Learning cloud computing, accessing the resources and services needed to function with dynamically changing needs, thereby applying cloud privacy and security concepts to cloud platforms to create a secure cloud environment To analyze and solve conceptual and practical problems from diverse industries such as government manufacturing, retail, education, banking/finance, healthcare, and pharmaceutical Undertake industrial research projects to develop future solutions in the field of information security to impact technological advancement After completing this course, students can work as:  System administrator Network Security Professional Web Security Checker Information Security Analyst"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 2324,
+      "createdAt": "2026-04-29T06:37:12.999Z",
+      "updatedAt": "2026-12-28T04:04:57.710Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809826711-45d8bd50.jpg",
+      "shortDescription": "The objective of PGCP-ITISS is to train students in the field of Human-Computer Interaction and Cyber ​​and Network Security. ",
+      "visibleOn": [
+        "sunbeaminfo.com"
+      ]
+    }

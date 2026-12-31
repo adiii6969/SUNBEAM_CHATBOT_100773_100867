@@ -1,0 +1,32 @@
+{
+      "_id": "69f19d63ff50429bb23415d0",
+      "name": "Post Graduate Certificate Programme in Embedded Systems Design (PGCP-ESD)",
+      "slug": "post-graduate-certificate-programme-in-embedded-systems-design-pgcp-esd",
+      "category": {
+        "_id": "69dd18fc28569bcc15982e6c",
+        "slug": "post-graduate-diploma-programmes",
+        "icon": "fa-university",
+        "name": "Post Graduate Diploma Programmes"
+      },
+      "description": "\u003Cp\u003E\u003Cspan style=\"color: rgb(33, 37, 41); background-color: rgb(255, 255, 255);\"\u003EEmbedded&nbsp;systems&nbsp;is&nbsp;a&nbsp;specialized&nbsp;field&nbsp;where&nbsp;engineers&nbsp;need&nbsp;to&nbsp;have&nbsp;good&nbsp;knowledge&nbsp;in&nbsp;hardware&nbsp;and&nbsp;software&nbsp;design.&nbsp;Keeping&nbsp;this&nbsp;aspect&nbsp;in&nbsp;mind,&nbsp;C-DAC&nbsp;has&nbsp;designed&nbsp;this&nbsp;course&nbsp;with&nbsp;equal&nbsp;emphasis&nbsp;on&nbsp;hardware&nbsp;and&nbsp;software,&nbsp;enabling&nbsp;engineers&nbsp;to&nbsp;meet&nbsp;the&nbsp;challenges&nbsp;in&nbsp;designing&nbsp;and&nbsp;developing&nbsp;cutting-edge&nbsp;embedded&nbsp;systems.&nbsp;The&nbsp;objective&nbsp;of&nbsp;this&nbsp;course&nbsp;is&nbsp;to&nbsp;enable&nbsp;students&nbsp;to&nbsp;work&nbsp;on&nbsp;embedded&nbsp;technology&nbsp;scenarios,&nbsp;as&nbsp;well&nbsp;as&nbsp;prepare&nbsp;them&nbsp;to&nbsp;keep&nbsp;pace&nbsp;with&nbsp;the&nbsp;changing&nbsp;face&nbsp;of&nbsp;technology&nbsp;and&nbsp;the&nbsp;requirements&nbsp;of&nbsp;the&nbsp;growing&nbsp;electronics&nbsp;and&nbsp;IT&nbsp;industry.&nbsp;The&nbsp;curriculum&nbsp;has&nbsp;been&nbsp;designed&nbsp;keeping&nbsp;in&nbsp;mind&nbsp;the&nbsp;latest&nbsp;technology&nbsp;in&nbsp;embedded&nbsp;systems&nbsp;as&nbsp;well&nbsp;as&nbsp;the&nbsp;contemporary&nbsp;and&nbsp;future&nbsp;human&nbsp;resource&nbsp;requirements&nbsp;of&nbsp;the&nbsp;ICT&nbsp;industry.&nbsp;The&nbsp;course&nbsp;includes&nbsp;a&nbsp;module&nbsp;on&nbsp;Internet&nbsp;of&nbsp;Things&nbsp;(IoT),&nbsp;specifically&nbsp;focusing&nbsp;on&nbsp;IoT&nbsp;architecture,&nbsp;applications,&nbsp;standards&nbsp;and&nbsp;protocols.\u003C/span\u003E\u003C/p\u003E",
+      "duration": {
+        "value": 1200,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "C-CAT Syllabus"
+      ],
+      "learningOutcomes": [
+        "Candidates will be trained in hardware and firmware design of Embedded System based applications, Internet of Things (IoT), project development and management skills. At the end of the course students will be able to work as System Design Engineers and Embedded Engineers with good knowledge of RT Linux, Microcontroller and Microprocessor based design, Device Drivers and RTOS. Students can start a career as Embedded Developer, Tester and Lead Project Manager after gaining relevant experience."
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 2353,
+      "createdAt": "2026-04-29T05:55:47.339Z",
+      "updatedAt": "2026-12-28T04:06:25.707Z",
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1777809968334-8f40291d.jpg",
+      "shortDescription": "Keeping in view the increasing use of embedded systems in everyday life and the need for trained human resources in this emerging field, C-DAC launched PGCP-ESD programme for Computer, IT and Electronics Engineers. ",
+      "visibleOn": [
+        "sunbeaminfo.com"
+      ]
+    }

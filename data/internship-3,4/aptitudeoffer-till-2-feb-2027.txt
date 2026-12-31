@@ -1,0 +1,36 @@
+{
+      "_id": "69dd18fc63f6f78345d0f1ed",
+      "name": "Aptitude(Offer till 2 Feb 2027)",
+      "slug": "aptitudeoffer-till-2-feb-2027",
+      "category": {
+        "_id": "69dd18cc1a61ea003c322d6d",
+        "name": "SunBeam Certified Courses",
+        "slug": "sunbeam-certified-courses",
+        "icon": "fa-certificate"
+      },
+      "shortDescription": "A 30-hour aptitude preparation course covering quantitative skills, reasoning, and English for competitive exams and campus placements.",
+      "description": "\u003Cp\u003EA&nbsp;focused&nbsp;aptitude&nbsp;course&nbsp;designed&nbsp;for&nbsp;students&nbsp;and&nbsp;fresher&nbsp;professionals&nbsp;preparing&nbsp;for&nbsp;competitive&nbsp;exams&nbsp;and&nbsp;campus&nbsp;placements.&nbsp;Covers&nbsp;English&nbsp;grammar&nbsp;and&nbsp;comprehension,&nbsp;logical&nbsp;reasoning,&nbsp;and&nbsp;quantitative&nbsp;aptitude&nbsp;including&nbsp;number&nbsp;theory,&nbsp;algebra,&nbsp;probability,&nbsp;permutations/combinations,&nbsp;and&nbsp;more.&nbsp;Includes&nbsp;a&nbsp;test&nbsp;series&nbsp;for&nbsp;practice&nbsp;and&nbsp;evaluation.\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Cp\u003E\u003C/p\u003E\u003Ch2\u003E\u003Cstrong style=\"background-color: rgb(255, 255, 204);\"\u003E🎉Offer:&nbsp;\u003Cs\u003E₹.&nbsp;4444\u003C/s\u003E&nbsp;₹.3838/-&nbsp;(Valid&nbsp;till&nbsp;2&nbsp;Feb&nbsp;2027)\u003C/strong\u003E\u003C/h2\u003E",
+      "duration": {
+        "value": 30,
+        "unit": "hours"
+      },
+      "prerequisites": [
+        "Students and freshers preparing for competitive exams or campus placements"
+      ],
+      "learningOutcomes": [
+        "Test series included for practice",
+        "Covers all major aptitude exam categories",
+        "Preparation for campus placement aptitude tests",
+        "Competitive examination preparation (C-CAT, GATE, TCS, Infosys, Wipro placement tests)"
+      ],
+      "featured": true,
+      "isActive": true,
+      "viewCount": 578,
+      "createdAt": "2026-04-13T16:25:32.458Z",
+      "updatedAt": "2026-12-27T16:39:18.534Z",
+      "order": 0,
+      "visibleOn": [
+        "sunbeaminfo.in"
+      ],
+      "image": "https://api.sunbeaminfo.in/uploads/uploads/upload-1781276297690-0795fdc2.jpg"
+    }
